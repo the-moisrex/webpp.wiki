@@ -1,6 +1,3 @@
-## Install instructions for Web++
-
-
 ### Arch Linux
 
 ```bash
