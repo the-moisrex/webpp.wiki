@@ -1,1 +1,1 @@
-Written by: Mohammad Bahoosh (@the-moisrex)
+Written by: [Mohammad Bahoosh (@the-moisrex)](https://github.com/the-moisrex)
