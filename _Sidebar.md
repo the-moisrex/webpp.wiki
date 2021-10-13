@@ -1,1 +1,1 @@
-Contribute to the discussion about development of this wiki here: #16
+Contribute to the discussion about development of this wiki at [this issue](https://github.com/the-moisrex/webpp/issues/16); HELP ME!
